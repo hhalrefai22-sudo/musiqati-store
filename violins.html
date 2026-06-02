@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قسم الكمان والآلات الوترية - متجر موسيقاتي</title>
+    <link rel="stylesheet" href="style.CSS">
+</head>
+<body>
+
+    <header>
+        <button onclick="document.location='index.html'">العودة للصفحة الرئيسية</button>
+        <button onclick="document.location='store.html'">العودة للمتجر</button>
+        <h1>قسم الكمان والآلات الوترية</h1>
+        <img src="img/1.png" alt="شعار" height="40" width="100">
+    </header>
+
+    <nav>
+        <select id="categories" onchange="if(this.value) document.location=this.value;">
+            <option value="violins.html">كمان وآلات وترية</option>
+            <option value="store.html">كل الآلات</option>
+            <option value="guitars.html">جيتارات</option>
+            <option value="pianos.html">بيانو إلكتروني</option>
+        </select> 
+    </nav>
+
+    <main>
+        <section class="products-section">
+            <h3>أرقى آلات الكمان والآلات الوترية المتاحة</h3>
+            
+            <div class="products-container">
+                <div class="product-card">
+                    <img src="img/كمان والة تريلة/كمان خشبي.jpg" alt="كمان كلاسيكي خشبي" class="product-thumb" height="200" width="150">
+                    <p class="product-title">كمان كلاسيكي خشب طبيعي مصقول</p>
+                    <p class="product-price">130 د.أ</p>
+                </div>
+
+                <div class="product-card">
+                    <img src="img/كمان والة تريلة/كمان ابيض.jpg" alt="كمان أبيض ملكي" class="product-thumb" height="200" width="150">
+                    <p class="product-title">كمان أكوستيك أبيض ملكي لامع</p>
+                    <p class="product-price">145 د.أ</p>
+                </div>
+
+                <div class="product-card">
+                    <img src="img/كمان والة تريلة/كمان بنفسجي.jpg" alt="كمان بنفسجي مزخرف" class="product-thumb" height="200" width="150">
+                    <p class="product-title">كمان بنفسجي مزخرف مع الحقيبة والقوس</p>
+                    <p class="product-price">160 د.أ</p>
+                </div>
+
+                <div class="product-card">
+                    <img src="img/كمان والة تريلة/كمان مزخرف.jpg" alt="كمان أزرق مزخرف بنقوش الثلج" class="product-thumb" height="200" width="150">
+                    <p class="product-title">كمان أزرق بنقوش الثلج المميزة</p>
+                    <p class="product-price">175 د.أ</p>
+                </div>
+
+                <div class="product-card">
+                    <img src="img/كمان والة تريلة/كمان ور.jpg" alt="آلة تشيلو وردية" class="product-thumb" height="200" width="150">
+                    <p class="product-title">آلة تشيلو (Cello) وردية إصدار خاص</p>
+                    <p class="product-price">420 د.أ</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>
